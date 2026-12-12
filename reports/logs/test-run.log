@@ -1,0 +1,121 @@
+06:57:09 | INFO    | Conftest | Browser launched (headless=True)
+06:57:09 | INFO    | TC-01 | TC-01 started: login with INVALID credentials
+06:57:13 | INFO    | TC-01 | Error message shown: 'Invalid credentials'
+06:57:13 | INFO    | Screenshot | Screenshot saved: TC01_invalid_login.png
+06:57:13 | INFO    | TC-01 | TC-01 PASSED
+06:57:13 | INFO    | Conftest | Browser closed
+06:57:14 | INFO    | Conftest | Browser launched (headless=True)
+06:57:14 | INFO    | TC-02 | TC-02 started: login with VALID credentials
+06:57:18 | INFO    | TC-02 | Dashboard URL: https://opensource-demo.orangehrmlive.com/web/index.php/dashboard/index
+06:57:18 | INFO    | Screenshot | Screenshot saved: TC02_dashboard.png
+06:57:18 | INFO    | TC-02 | TC-02 PASSED
+06:57:18 | INFO    | Conftest | Browser closed
+06:57:19 | INFO    | Conftest | Browser launched (headless=True)
+06:57:19 | INFO    | TC-03 | TC-03 started: add employee STQA Emp080657
+06:57:42 | INFO    | TC-03 | New employee created. URL: https://opensource-demo.orangehrmlive.com/web/index.php/pim/viewPersonalDetails/empNumber/267
+06:57:42 | INFO    | Screenshot | Screenshot saved: TC03_add_employee.png
+06:57:42 | INFO    | TC-03 | TC-03 PASSED
+06:57:42 | INFO    | Conftest | Browser closed
+06:57:43 | INFO    | Conftest | Browser launched (headless=True)
+06:57:43 | INFO    | TC-04 | TC-04 started: search for 'STQA Emp080657'
+06:57:51 | INFO    | Screenshot | Screenshot saved: TC04_search_employee.png
+06:57:51 | INFO    | TC-04 | TC-04 PASSED - employee found in results
+06:57:51 | INFO    | Conftest | Browser closed
+06:57:52 | INFO    | Conftest | Browser launched (headless=True)
+06:57:52 | INFO    | TC-05 | TC-05 started: update employee 'STQA Emp080657'
+06:58:24 | INFO    | TC-05 | First name updated to: STQAUpdated
+06:58:24 | INFO    | Screenshot | Screenshot saved: TC05_update_employee.png
+06:58:24 | INFO    | TC-05 | TC-05 PASSED
+06:58:24 | INFO    | Conftest | Browser closed
+06:58:25 | INFO    | Conftest | Browser launched (headless=True)
+06:58:25 | INFO    | TC-06 | TC-06 started: logout
+06:58:33 | INFO    | Screenshot | Screenshot saved: TC06_logout.png
+06:58:33 | INFO    | TC-06 | TC-06 PASSED - back on login page: https://opensource-demo.orangehrmlive.com/web/index.php/auth/login
+06:58:33 | INFO    | Conftest | Browser closed
+14:53:37 | INFO    | Conftest | Browser launched (headless=True)
+14:53:37 | INFO    | TC-01 | TC-01 started: login with INVALID credentials
+14:53:44 | INFO    | TC-01 | Error message shown: 'Invalid credentials'
+14:53:44 | INFO    | Screenshot | Screenshot saved: TC01_invalid_login.png
+14:53:44 | INFO    | TC-01 | TC-01 PASSED
+14:53:44 | INFO    | Conftest | Browser closed
+14:53:45 | INFO    | Conftest | Browser launched (headless=True)
+14:53:45 | INFO    | TC-02 | TC-02 started: login with VALID credentials
+14:53:51 | INFO    | TC-02 | Dashboard URL: https://opensource-demo.orangehrmlive.com/web/index.php/dashboard/index
+14:53:51 | INFO    | Screenshot | Screenshot saved: TC02_dashboard.png
+14:53:51 | INFO    | TC-02 | TC-02 PASSED
+14:53:51 | INFO    | Conftest | Browser closed
+14:53:52 | INFO    | Conftest | Browser launched (headless=True)
+14:53:52 | INFO    | TC-03 | TC-03 started: add employee STQA Emp081453
+14:54:18 | INFO    | TC-03 | New employee created. URL: https://opensource-demo.orangehrmlive.com/web/index.php/pim/viewPersonalDetails/empNumber/303
+14:54:18 | INFO    | Screenshot | Screenshot saved: TC03_add_employee.png
+14:54:18 | INFO    | TC-03 | TC-03 PASSED
+14:54:18 | INFO    | Conftest | Browser closed
+14:54:19 | INFO    | Conftest | Browser launched (headless=True)
+14:54:19 | INFO    | TC-04 | TC-04 started: search for 'STQA Emp081453'
+14:54:34 | INFO    | Screenshot | Screenshot saved: TC04_search_employee.png
+14:54:34 | INFO    | TC-04 | TC-04 PASSED - employee found in results
+14:54:34 | INFO    | Conftest | Browser closed
+14:54:35 | INFO    | Conftest | Browser launched (headless=True)
+14:54:35 | INFO    | TC-05 | TC-05 started: update employee 'STQA Emp081453'
+14:55:12 | INFO    | TC-05 | First name updated to: STQAUpdated
+14:55:12 | INFO    | Screenshot | Screenshot saved: TC05_update_employee.png
+14:55:12 | INFO    | TC-05 | TC-05 PASSED
+14:55:12 | INFO    | Conftest | Browser closed
+14:55:13 | INFO    | Conftest | Browser launched (headless=True)
+14:55:13 | INFO    | TC-06 | TC-06 started: logout
+14:55:25 | INFO    | Screenshot | Screenshot saved: TC06_logout.png
+14:55:25 | INFO    | TC-06 | TC-06 PASSED - back on login page: https://opensource-demo.orangehrmlive.com/web/index.php/auth/login
+14:55:26 | INFO    | Conftest | Browser closed
+10:36:14 | INFO    | Conftest | Browser launched (headless=True)
+10:36:14 | INFO    | TC-01 | TC-01 started: login with INVALID credentials
+10:36:19 | INFO    | TC-01 | Error message shown: 'Invalid credentials'
+10:36:19 | INFO    | Screenshot | Screenshot saved: TC01_invalid_login.png
+10:36:19 | INFO    | TC-01 | TC-01 PASSED
+10:36:19 | INFO    | Conftest | Browser closed
+10:36:19 | INFO    | Conftest | Browser launched (headless=True)
+10:36:19 | INFO    | TC-02 | TC-02 started: login with VALID credentials
+10:36:24 | INFO    | TC-02 | Dashboard URL: https://opensource-demo.orangehrmlive.com/web/index.php/dashboard/index
+10:36:24 | INFO    | Screenshot | Screenshot saved: TC02_dashboard.png
+10:36:24 | INFO    | TC-02 | TC-02 PASSED
+10:36:24 | INFO    | Conftest | Browser closed
+10:36:25 | INFO    | Conftest | Browser launched (headless=True)
+10:36:25 | INFO    | TC-03 | TC-03 started: add employee STQA Emp121036
+10:36:35 | INFO    | Screenshot | Screenshot saved: FAIL_test_tc03_add_new_employee.png
+10:36:35 | INFO    | Conftest | Browser closed
+10:36:35 | INFO    | Conftest | Browser launched (headless=True)
+10:36:35 | INFO    | TC-04 | TC-04 started: search for 'STQA Emp121036'
+10:37:04 | INFO    | Screenshot | Screenshot saved: FAIL_test_tc04_search_employee_by_name.png
+10:37:04 | INFO    | Conftest | Browser closed
+10:37:05 | INFO    | Conftest | Browser launched (headless=True)
+10:37:05 | INFO    | TC-05 | TC-05 started: update employee 'STQA Emp121036'
+10:37:35 | INFO    | Screenshot | Screenshot saved: FAIL_test_tc05_update_employee_details.png
+10:37:35 | INFO    | Conftest | Browser closed
+10:37:37 | INFO    | Conftest | Browser launched (headless=True)
+10:37:37 | INFO    | TC-06 | TC-06 started: logout
+10:37:44 | INFO    | Screenshot | Screenshot saved: TC06_logout.png
+10:37:44 | INFO    | TC-06 | TC-06 PASSED - back on login page: https://opensource-demo.orangehrmlive.com/web/index.php/auth/login
+10:37:44 | INFO    | Conftest | Browser closed
+11:50:12 | INFO    | Conftest | Browser launched (headless=True)
+11:50:12 | INFO    | TC-01 | TC-01 started: login with INVALID credentials
+11:50:13 | INFO    | Screenshot | Screenshot saved: FAIL_test_tc01_reject_login_with_invalid_credentials.png
+11:50:13 | INFO    | Conftest | Browser closed
+11:50:13 | INFO    | Conftest | Browser launched (headless=True)
+11:50:13 | INFO    | TC-02 | TC-02 started: login with VALID credentials
+11:50:14 | INFO    | Screenshot | Screenshot saved: FAIL_test_tc02_sign_in_and_open_dashboard.png
+11:50:14 | INFO    | Conftest | Browser closed
+11:50:14 | INFO    | Conftest | Browser launched (headless=True)
+11:50:14 | INFO    | TC-03 | TC-03 started: add employee STQA Emp121150
+11:50:14 | INFO    | Screenshot | Screenshot saved: FAIL_test_tc03_add_new_employee.png
+11:50:14 | INFO    | Conftest | Browser closed
+11:50:15 | INFO    | Conftest | Browser launched (headless=True)
+11:50:15 | INFO    | TC-04 | TC-04 started: search for 'STQA Emp121150'
+11:50:15 | INFO    | Screenshot | Screenshot saved: FAIL_test_tc04_search_employee_by_name.png
+11:50:15 | INFO    | Conftest | Browser closed
+11:50:16 | INFO    | Conftest | Browser launched (headless=True)
+11:50:16 | INFO    | TC-05 | TC-05 started: update employee 'STQA Emp121150'
+11:50:16 | INFO    | Screenshot | Screenshot saved: FAIL_test_tc05_update_employee_details.png
+11:50:16 | INFO    | Conftest | Browser closed
+11:50:16 | INFO    | Conftest | Browser launched (headless=True)
+11:50:16 | INFO    | TC-06 | TC-06 started: logout
+11:50:16 | INFO    | Screenshot | Screenshot saved: FAIL_test_tc06_logout.png
+11:50:17 | INFO    | Conftest | Browser closed

@@ -1,0 +1,13 @@
+{
+  "name": "stqa-cypress",
+  "version": "1.0.0",
+  "private": true,
+  "description": "STQA Cypress scenario for OrangeHRM",
+  "scripts": {
+    "cypress:open": "cypress open",
+    "test": "cypress run"
+  },
+  "devDependencies": {
+    "cypress": "^13.17.0"
+  }
+}

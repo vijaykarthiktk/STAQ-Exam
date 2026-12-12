@@ -1,0 +1,17 @@
+Requirement ID,Requirement,Test Case ID,Test Case / Scenario,Tool,Type,Evidence,Status
+REQ-01,Reject login with invalid credentials,TC-01,Login with wrong username/password shows 'Invalid credentials',Selenium POM,Functional Negative,reports/selenium-screenshots/TC01_invalid_login.png + extent-report.html,PASSED
+REQ-02,Sign in and open dashboard,TC-02,Valid login (Admin) opens Dashboard,Selenium POM,Functional Positive,reports/selenium-screenshots/TC02_dashboard.png + extent-report.html,PASSED
+REQ-03,Add a new employee,TC-03,PIM Add Employee then Personal Details opens,Selenium POM,Functional Positive,reports/selenium-screenshots/TC03_add_employee.png + extent-report.html,PASSED
+REQ-04,Search employee by name,TC-04,PIM Employee List search finds created employee,Selenium POM,Functional Positive,reports/selenium-screenshots/TC04_search_employee.png + extent-report.html,PASSED
+REQ-05,Update employee details,TC-05,Edit First Name and Save,Selenium POM,Functional Positive,reports/selenium-screenshots/TC05_update_employee.png + extent-report.html,PASSED
+REQ-06,Logout (6th critical scenario),TC-06,User menu Logout returns to login page,Selenium POM,Functional Positive,reports/selenium-screenshots/TC06_logout.png + extent-report.html,PASSED
+REQ-07,Automate 1 scenario using Cypress,TC-CYP-01,Valid login opens Dashboard,Cypress,Functional Positive,reports/cypress-screenshots/TC-CYP-01_dashboard.png,PASSED
+REQ-08,JMeter scenario 1 - baseline load,LT-01,10 users GET login page,JMeter,Performance,Baseline in reports/jmeter-results.jtl + dashboard,PASSED (0% errors)
+REQ-09,JMeter scenario 2 - stress load,LT-02,50 users x3 loops GET login page,JMeter,Performance,Stress in reports/jmeter-results.jtl + dashboard,PASSED (0% errors)
+REQ-10,JMeter scenario 3 - dashboard URL load,LT-03,100 users x2 loops GET dashboard URL,JMeter,Performance,Dashboard load in reports/jmeter-results.jtl + dashboard,PASSED (0% errors)
+REQ-11,Generate extent reports,REP-01,Extent-style HTML report from Selenium run,Python report generator,Reporting,reports/extent-report.html,PASSED
+REQ-12,Screenshots feature,REP-02,Screenshot per test (pass + failure),Selenium/Cypress utilities,Reporting,reports/selenium-screenshots/ and reports/cypress-screenshots/,PASSED
+REQ-13,Logging feature,REP-03,Console + file logging of every step,Python logging,Reporting,reports/logs/test-run.log,PASSED
+REQ-14,Jenkins pipeline,PIPE-01,Pipeline: Selenium -> Cypress -> JMeter -> Publish reports,Jenkinsfile,CI/CD,Jenkinsfile at project root,DEFINED (runs on Jenkins agent with Python/Node/JMeter/Chrome)
+REQ-15,Defect reporting,DEF-01..04,Defect log from test cycle,Manual documentation,Reporting,docs/Defect-Report.md + PDF Chapter 9,COMPLETED
+REQ-16,Traceability matrix,MAP-01,Requirement to test-case mapping,Manual documentation,Reporting,docs/Traceability-Matrix.csv + PDF Chapter 10,COMPLETED

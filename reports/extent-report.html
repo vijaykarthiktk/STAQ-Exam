@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8"><title>STQA Extent Report - OrangeHRM</title>
+<style>
+ body{font-family:Arial,sans-serif;background:#f4f6f9;margin:0;padding:24px;color:#222}
+ h1{margin:0 0 4px} .sub{color:#666;margin-bottom:18px}
+ .row{display:flex;gap:14px;flex-wrap:wrap;margin-bottom:18px}
+ .stat{background:#fff;border-radius:10px;padding:16px 22px;box-shadow:0 1px 4px #0002;min-width:150px}
+ .stat b{font-size:28px;display:block} .stat span{color:#666;font-size:13px}
+ .card{background:#fff;border-radius:10px;padding:16px 20px;margin-bottom:14px;box-shadow:0 1px 4px #0002}
+ .badge{color:#fff;font-size:12px;padding:3px 10px;border-radius:12px;vertical-align:middle}
+ table{background:#fff;border-collapse:collapse;box-shadow:0 1px 4px #0002;margin-bottom:18px}
+ td,th{border:1px solid #ddd;padding:8px 14px;text-align:left;font-size:14px}
+</style></head><body>
+<h1>STQA Extent Report</h1><div class="sub">OrangeHRM (opensource-demo) &middot; Selenium POM &middot; 12 December 2026, 11:50 AM</div>
+<div class="row">
+  <div class="stat"><span>Total Tests</span><b>6</b></div>
+  <div class="stat"><span>Passed</span><b style="color:green">0</b></div>
+  <div class="stat"><span>Failed</span><b style="color:red">6</b></div>
+  <div class="stat"><span>Pass %</span><b>0.0%</b></div>
+</div>
+<table><tr><th colspan="2">Environment</th></tr>
+<tr><td>Application</td><td>OrangeHRM Demo</td></tr>
+<tr><td>Browser</td><td>Chrome (headless via Selenium Manager)</td></tr>
+<tr><td>Framework</td><td>Python + Selenium POM + Pytest</td></tr>
+<tr><td>Base URL</td><td>https://opensource-demo.orangehrmlive.com/web/index.php/auth/login</td></tr></table>
+
+        <div class="card">
+          <h3><span style="color:red">&#9679;</span> test_tc01_reject_login_with_invalid_credentials
+              <span class="badge" style="background:red">FAILED</span></h3>
+          <p><b>Duration:</b> 0.14 s &nbsp;|&nbsp; <b>Time:</b> 11:50:13</p>
+          <p><b>Error:</b> tests/test_01_invalid_login.py:15: in test_tc01_reject_login_with_invalid_credentials
+    login = LoginPage(driver).open()
+            ^^^^^^^^^^^^^^^^^^^^^^^^
+pages/login_page.py:23: in open
+    self.driver.get(config.BASE_URL)
+venv/lib/python3.14/site-packages/selenium/webdriver/remote/webdriver.py:589: in get
+    self.execute(Command.GET, {&quot;url&quot;: url})
+venv/lib/python3.14/site-packages/selenium/webdriver/remote/webdriver.py:569: in execute
+    self.error_handler.check_response(response)
+venv/lib/python3.14/site-packages/selenium/webdriver/remote/errorhandler.py:234: in check_response
+    ra</p>
+          <a href="selenium-screenshots/FAIL_test_tc01_reject_login_with_invalid_credentials.png"><img src="selenium-screenshots/FAIL_test_tc01_reject_login_with_invalid_credentials.png" alt="screenshot" style="max-width:520px;border:1px solid #ccc"></a>
+        </div>
+        <div class="card">
+          <h3><span style="color:red">&#9679;</span> test_tc02_sign_in_and_open_dashboard
+              <span class="badge" style="background:red">FAILED</span></h3>
+          <p><b>Duration:</b> 0.11 s &nbsp;|&nbsp; <b>Time:</b> 11:50:13</p>
+          <p><b>Error:</b> tests/test_02_valid_login.py:16: in test_tc02_sign_in_and_open_dashboard
+    LoginPage(driver).open().login(config.VALID_USERNAME, config.VALID_PASSWORD)
+    ^^^^^^^^^^^^^^^^^^^^^^^^
+pages/login_page.py:23: in open
+    self.driver.get(config.BASE_URL)
+venv/lib/python3.14/site-packages/selenium/webdriver/remote/webdriver.py:589: in get
+    self.execute(Command.GET, {&quot;url&quot;: url})
+venv/lib/python3.14/site-packages/selenium/webdriver/remote/webdriver.py:569: in execute
+    self.error_handler.check_response(response)
+venv/lib/python3.14/site-packages/selenium/webdriver/remote/errorhandler.py:234: i</p>
+          <a href="selenium-screenshots/FAIL_test_tc02_sign_in_and_open_dashboard.png"><img src="selenium-screenshots/FAIL_test_tc02_sign_in_and_open_dashboard.png" alt="screenshot" style="max-width:520px;border:1px solid #ccc"></a>
+        </div>
+        <div class="card">
+          <h3><span style="color:red">&#9679;</span> test_tc03_add_new_employee
+              <span class="badge" style="background:red">FAILED</span></h3>
+          <p><b>Duration:</b> 0.08 s &nbsp;|&nbsp; <b>Time:</b> 11:50:14</p>
+          <p><b>Error:</b> tests/test_03_add_employee.py:17: in test_tc03_add_new_employee
+    LoginPage(driver).open().login(config.VALID_USERNAME, config.VALID_PASSWORD)
+    ^^^^^^^^^^^^^^^^^^^^^^^^
+pages/login_page.py:23: in open
+    self.driver.get(config.BASE_URL)
+venv/lib/python3.14/site-packages/selenium/webdriver/remote/webdriver.py:589: in get
+    self.execute(Command.GET, {&quot;url&quot;: url})
+venv/lib/python3.14/site-packages/selenium/webdriver/remote/webdriver.py:569: in execute
+    self.error_handler.check_response(response)
+venv/lib/python3.14/site-packages/selenium/webdriver/remote/errorhandler.py:234: in check_r</p>
+          <a href="selenium-screenshots/FAIL_test_tc03_add_new_employee.png"><img src="selenium-screenshots/FAIL_test_tc03_add_new_employee.png" alt="screenshot" style="max-width:520px;border:1px solid #ccc"></a>
+        </div>
+        <div class="card">
+          <h3><span style="color:red">&#9679;</span> test_tc04_search_employee_by_name
+              <span class="badge" style="background:red">FAILED</span></h3>
+          <p><b>Duration:</b> 0.09 s &nbsp;|&nbsp; <b>Time:</b> 11:50:15</p>
+          <p><b>Error:</b> tests/test_04_search_employee.py:19: in test_tc04_search_employee_by_name
+    LoginPage(driver).open().login(config.VALID_USERNAME, config.VALID_PASSWORD)
+    ^^^^^^^^^^^^^^^^^^^^^^^^
+pages/login_page.py:23: in open
+    self.driver.get(config.BASE_URL)
+venv/lib/python3.14/site-packages/selenium/webdriver/remote/webdriver.py:589: in get
+    self.execute(Command.GET, {&quot;url&quot;: url})
+venv/lib/python3.14/site-packages/selenium/webdriver/remote/webdriver.py:569: in execute
+    self.error_handler.check_response(response)
+venv/lib/python3.14/site-packages/selenium/webdriver/remote/errorhandler.py:234: </p>
+          <a href="selenium-screenshots/FAIL_test_tc04_search_employee_by_name.png"><img src="selenium-screenshots/FAIL_test_tc04_search_employee_by_name.png" alt="screenshot" style="max-width:520px;border:1px solid #ccc"></a>
+        </div>
+        <div class="card">
+          <h3><span style="color:red">&#9679;</span> test_tc05_update_employee_details
+              <span class="badge" style="background:red">FAILED</span></h3>
+          <p><b>Duration:</b> 0.08 s &nbsp;|&nbsp; <b>Time:</b> 11:50:16</p>
+          <p><b>Error:</b> tests/test_05_update_employee.py:20: in test_tc05_update_employee_details
+    LoginPage(driver).open().login(config.VALID_USERNAME, config.VALID_PASSWORD)
+    ^^^^^^^^^^^^^^^^^^^^^^^^
+pages/login_page.py:23: in open
+    self.driver.get(config.BASE_URL)
+venv/lib/python3.14/site-packages/selenium/webdriver/remote/webdriver.py:589: in get
+    self.execute(Command.GET, {&quot;url&quot;: url})
+venv/lib/python3.14/site-packages/selenium/webdriver/remote/webdriver.py:569: in execute
+    self.error_handler.check_response(response)
+venv/lib/python3.14/site-packages/selenium/webdriver/remote/errorhandler.py:234: </p>
+          <a href="selenium-screenshots/FAIL_test_tc05_update_employee_details.png"><img src="selenium-screenshots/FAIL_test_tc05_update_employee_details.png" alt="screenshot" style="max-width:520px;border:1px solid #ccc"></a>
+        </div>
+        <div class="card">
+          <h3><span style="color:red">&#9679;</span> test_tc06_logout
+              <span class="badge" style="background:red">FAILED</span></h3>
+          <p><b>Duration:</b> 0.08 s &nbsp;|&nbsp; <b>Time:</b> 11:50:16</p>
+          <p><b>Error:</b> tests/test_06_logout.py:16: in test_tc06_logout
+    LoginPage(driver).open().login(config.VALID_USERNAME, config.VALID_PASSWORD)
+    ^^^^^^^^^^^^^^^^^^^^^^^^
+pages/login_page.py:23: in open
+    self.driver.get(config.BASE_URL)
+venv/lib/python3.14/site-packages/selenium/webdriver/remote/webdriver.py:589: in get
+    self.execute(Command.GET, {&quot;url&quot;: url})
+venv/lib/python3.14/site-packages/selenium/webdriver/remote/webdriver.py:569: in execute
+    self.error_handler.check_response(response)
+venv/lib/python3.14/site-packages/selenium/webdriver/remote/errorhandler.py:234: in check_response
+    rais</p>
+          <a href="selenium-screenshots/FAIL_test_tc06_logout.png"><img src="selenium-screenshots/FAIL_test_tc06_logout.png" alt="screenshot" style="max-width:520px;border:1px solid #ccc"></a>
+        </div>
+</body></html>

@@ -1,0 +1,9 @@
+# Generated / machine-specific - recreate with the commands in README.md
+selenium-pom/venv/
+selenium-pom/__pycache__/
+selenium-pom/.pytest_cache/
+cypress/node_modules/
+cypress/cypress/videos/
+__pycache__/
+*.pyc
+.DS_Store
